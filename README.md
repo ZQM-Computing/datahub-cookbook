@@ -27,6 +27,10 @@ A **DataHub cookbook** — metadata catalog and lineage over data platforms. Que
 
 Data platform engineers who catalog datasets and trace lineage.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
