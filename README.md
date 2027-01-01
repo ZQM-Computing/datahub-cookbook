@@ -31,6 +31,8 @@ Data platform engineers who catalog datasets and trace lineage.
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+See also [Ingestion and lineage validation](docs/ingestion-and-lineage-validation.md) for workflow, configuration, validation, and failure-mode guidance.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
